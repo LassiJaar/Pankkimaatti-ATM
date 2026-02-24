@@ -1,0 +1,6 @@
+backend/node_modules/
+bank-automat/build/
+bank-automat/*.user
+.qtcreator/
+backend/.env
+backend/insert_transactions.js
